@@ -1,6 +1,6 @@
 1. Make sure Figaro gem is in the Gemfile
 2. `bundle install` or `gem figaro`. You should see that Figaro gem has been downloaded.
-3. Instal figaro: `$ figaro install` This creates a commented `config/application.yml` file and adds it to your `.gitignore`. Add your own configuration to this file and you're done!
+3. Instal figaro: `$ figaro install` This creates a commented `config/application.yml` file and adds it to your `.gitignore`.
 4. Append this to your `config/application.yml`:
 ```
 development:
