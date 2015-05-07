@@ -15,16 +15,16 @@
 ## 27th April - 3rd May
 
 + Ignacio Lucero -> 5h
-+ Pol Verdaguer ->
++ Pol Verdaguer -> 
 + Zhouyang Xue -> 
 + Marc Garnica ->
 
 ## 4th May - 10th May [*First delivery*]
 
-+ Ignacio Lucero -> 10h
-+ Pol Verdaguer ->
-+ Zhouyang Xue -> 
-+ Marc Garnica ->
++ Ignacio Lucero -> 15h
++ Pol Verdaguer -> 10h
++ Zhouyang Xue -> 10h
++ Marc Garnica -> 10h
 
 ## 11th May - 17th May
 
