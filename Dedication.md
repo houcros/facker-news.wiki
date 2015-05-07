@@ -13,4 +13,4 @@
 
 ## 11th May - 17th May
 
-## 18th May - 24th May *Second delivery*
+## 18th May - 24th May [*Second delivery*]
