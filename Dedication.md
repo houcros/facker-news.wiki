@@ -9,7 +9,7 @@
 
 ## 27th April - 3rd May
 
-## 4th May - 10th May *First delivery*
+## 4th May - 10th May [*First delivery*]
 
 ## 11th May - 17th May
 
