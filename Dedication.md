@@ -2,21 +2,21 @@
 
 + Ignacio Lucero -> 3h
 + Pol Verdaguer ->
-+ Zhouyang Xue -> 
++ Zhouyang Xue -> 2h
 + Marc Garnica ->
 
 ## 20th April - 26th April
 
 + Ignacio Lucero -> 3h
 + Pol Verdaguer ->
-+ Zhouyang Xue -> 
++ Zhouyang Xue -> 2h
 + Marc Garnica ->
 
 ## 27th April - 3rd May
 
 + Ignacio Lucero -> 5h
 + Pol Verdaguer -> 
-+ Zhouyang Xue -> 
++ Zhouyang Xue -> 4h
 + Marc Garnica ->
 
 ## 4th May - 10th May [*First delivery*]
