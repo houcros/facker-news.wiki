@@ -38,4 +38,4 @@
 + Ignacio Lucero -> 4h
 + Pol Verdaguer ->
 + Zhouyang Xue -> 
-+ Marc Garnica ->
++ Marc Garnica -> 6h
