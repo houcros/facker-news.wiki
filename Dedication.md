@@ -39,3 +39,17 @@
 + Pol Verdaguer ->
 + Zhouyang Xue -> 3h
 + Marc Garnica -> 6h
+
+## 25th May - 31th May
+
++ Ignacio Lucero -> 
++ Pol Verdaguer -> 4h
++ Zhouyang Xue -> 
++ Marc Garnica -> 6h
+
+## 1th May - 6th June [*Third delivery*]
+
++ Ignacio Lucero -> 
++ Pol Verdaguer -> 3h
++ Zhouyang Xue -> 
++ Marc Garnica -> 10h
